@@ -24,12 +24,14 @@ https://www.todoco.app/
 
 ## Run with Docker
 
-The Docker image builds the React app and serves its static files with lightweight Nginx. On the home server, install Docker Engine with the Compose plugin, clone this repository, then run:
+The Docker image builds the React app for the `/todo` URL path and serves its static files with lightweight Nginx. The container is published only on the server's loopback interface at port 8080, for the family-server reverse proxy to reach. On the home server, install Docker Engine with the Compose plugin, clone this repository, then run:
 
 ```sh
 docker compose up --build -d
 ```
 
-Open `http://<server-ip>:8080`. To use another host port, set `APP_PORT` (for example, `APP_PORT=80 docker compose up --build -d`). Stop the app with `docker compose down`.
+Open the app through family-server at `http://<server-ip>:9000/todo/` (family-server's default port is 9000). To use another local upstream port, set `APP_PORT` to the same port configured as family-server's `TODO_UPSTREAM`. Stop the app with `docker compose down`.
+
+For the shorter `http://<server-ip>/todo/` URL, the server must also accept HTTP on port 80 and forward it to family-server. The todo container itself should stay on loopback port 8080; it does not need its own public port.
 
 This container hosts only the frontend. Sign-in and todo data still use the AWS Cognito and AppSync services configured in `src/aws-exports.js`; those AWS services must remain available. This setup does not move the backend or data onto the home server.

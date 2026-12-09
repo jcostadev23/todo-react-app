@@ -1,7 +1,7 @@
 {
   "name": "todo-app",
   "version": "0.1.0",
-  "homepage": "/",
+  "homepage": "/todo",
   "private": true,
   "dependencies": {
     "@aws-amplify/ui-react": "^4.6.4",
