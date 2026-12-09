@@ -1,0 +1,6 @@
+services:
+  todo-app:
+    build: .
+    ports:
+      - "${APP_PORT:-8080}:80"
+    restart: unless-stopped
