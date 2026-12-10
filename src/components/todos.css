@@ -17,6 +17,44 @@
   color: var(--parchment);
 }
 
+.todo-content {
+  flex: 1;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.todo-edit-form {
+  display: flex;
+  align-items: center;
+  flex: 1;
+  min-width: 0;
+  gap: 8px;
+}
+
+.todo-edit-input {
+  flex: 1;
+  min-width: 0;
+  padding: 6px 8px;
+  border: 1px solid var(--parchment);
+  border-radius: 4px;
+  background-color: var(--black-key);
+  color: var(--parchment);
+  font: inherit;
+}
+
+.todo-edit-action {
+  border: 0;
+  padding: 4px;
+  background: transparent;
+  color: var(--green-lantern);
+  font: inherit;
+  cursor: pointer;
+}
+
+.todo-edit-action:hover {
+  color: var(--parchment);
+}
+
 .mobile-form {
   display: flex;
   align-items: center;
