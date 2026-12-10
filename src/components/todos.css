@@ -1,29 +1,35 @@
-
 .todo {
-    display: flex;
-    align-items: center;
-    margin-bottom: 10px;
-    gap: 10px;
+  display: flex;
+  align-items: center;
+  margin-bottom: 10px;
+  gap: 10px;
+  padding: 10px 12px;
+  border-radius: 6px;
+  background-color: var(--grey-surface);
 }
 
 .todo-done {
-    color: #a0a3a3;;
+  color: #b9b09a;
+  text-decoration: line-through;
 }
 
 .todo-notDone {
-    color: #4f5050;
+  color: var(--parchment);
 }
-.mobile-form{
-    display: flex;
-    align-items: center;
-    gap: 10px
+
+.mobile-form {
+  display: flex;
+  align-items: center;
+  gap: 10px;
 }
-.display-date{
-    font-size: .8rem;
-    font-weight: bold;
+
+.display-date {
+  font-size: 0.8rem;
+  font-weight: bold;
 }
+
 @media (max-width: 500px) {
-    .mobile-form{
-        width: 100%;
-    }  
+  .mobile-form {
+    width: 100%;
+  }
 }

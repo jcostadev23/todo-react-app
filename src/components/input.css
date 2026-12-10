@@ -1,19 +1,27 @@
 .input {
-  box-shadow: 0 1px 3px 0 rgba(28, 28, 28, 0.1);
+  box-sizing: border-box;
+  box-shadow: 0 1px 3px 0 rgba(241, 233, 210, 0.12);
   border-radius: 6px;
   padding: 12px;
   font-size: 14px;
-  border: none;
+  border: 1px solid #4a4a4a;
   outline: none;
+  background-color: var(--grey-surface);
+  color: var(--parchment);
+}
+
+.input::placeholder {
+  color: #b9b09a;
 }
 
 .input-grow {
   flex-grow: 1;
 }
-@media (max-width: 500px){
-  .input{
+
+@media (max-width: 500px) {
+  .input {
     width: 100%;
     font-size: 14px;
     padding: 8px;
-}
+  }
 }

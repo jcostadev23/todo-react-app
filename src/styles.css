@@ -1,46 +1,66 @@
+:root {
+  --black-key: #242424;
+  --grey-surface: #303030;
+  --parchment: #f1e9d2;
+  --green-lantern: #39ff14;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  background-color: var(--black-key);
+  color: var(--parchment);
+}
 
 .card {
-    max-width: 600px;
-    padding: 20px;
-    margin: 0 auto;
+  max-width: 600px;
+  padding: 20px;
+  margin: 0 auto;
+  background-color: var(--black-key);
 }
 
 .form {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-    margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 20px;
 }
 
 .header {
-    text-align:center ;
-    font-size: 50px;
-    color: #9ae6b4;  
-    font-weight: 700;
-    margin-bottom: 20px;
+  text-align: center;
+  font-size: 50px;
+  color: var(--parchment);
+  font-weight: 700;
+  margin-bottom: 20px;
 }
 
 .listTodosDone {
-    display: flex;
-    justify-content: space-between;
-    color:#4f5050;
-    margin: 20px 0;
-    font-weight: 700;
-    align-items: center;
+  display: flex;
+  justify-content: space-between;
+  color: var(--parchment);
+  margin: 20px 0;
+  font-weight: 700;
+  align-items: center;
 }
-.listTodosDone:hover{
-    color:#858f9e;
-    cursor: pointer;
+
+.listTodosDone:hover {
+  color: var(--green-lantern);
+  cursor: pointer;
 }
 
 @media (max-width: 500px) {
-    .card{
-        padding: 10px;
-    }
-    .form{
-        flex-direction: column;
-    }
-    .header{
-        font-size: 30px;
-    }
+  .card {
+    padding: 10px;
+  }
+  .form {
+    flex-direction: column;
+  }
+  .header {
+    font-size: 30px;
+  }
 }
